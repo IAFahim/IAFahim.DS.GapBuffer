@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/IAFahim.DS.GapBuffer.Bench/IAFahim.DS.GapBuffer.Bench.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.DS.GapBuffer/IAFahim.DS.GapBuffer.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/IAFahim.DS.GapBuffer.Tests/IAFahim.DS.GapBuffer.Tests.csproj" />
+  </Folder>
+</Solution>
